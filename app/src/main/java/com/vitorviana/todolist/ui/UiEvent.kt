@@ -1,0 +1,9 @@
+package com.vitorviana.todolist.ui
+
+sealed interface UiEvent {
+
+    data class ShowSnackbar(val message: String) : UiEvent
+    data class Navigate<T: Any>(val route: T): UiEvent
+    data object NavigateBack: UiEvent
+
+}

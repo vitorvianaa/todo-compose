@@ -1,0 +1,50 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+
+# --- Arquivos de Build e Compilacao ---
+build/
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+
+# --- Configurações Locais e IDE (Android Studio/IntelliJ) ---
+.gradle/
+local.properties
+captures/
+.navigation/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardStore.xml
+.idea/libraries/
+.idea/modules/
+*.iml
+
+# --- Gerado por Kotlin ---
+.kotlin/
+
+# --- Sistema Operacional ---
+.DS_Store
+Thumbs.db
+
+# --- Logs e Testes ---
+*.log
+
+.idea/
